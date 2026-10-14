@@ -1,0 +1,20 @@
+{
+  "trial_type": {
+    "Description": "condition label of the epoch (release labels.mat: <hand>_<action>_<direction>); 'baseline_end' marks 500 ms into the epoch (release: first 500 ms of each trial are baseline)"
+  },
+  "sample": {
+    "Description": "first sample of the epoch in this file (epochs written back-to-back)"
+  },
+  "trial_index": {
+    "Description": "epoch number in the release (lfp_concatenated trial order; sessions concatenated by the authors)"
+  },
+  "hand": {
+    "Description": "lh/rh"
+  },
+  "action": {
+    "Description": "lift, slide or rotate"
+  },
+  "direction": {
+    "Description": "left or right"
+  }
+}

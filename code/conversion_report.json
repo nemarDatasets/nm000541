@@ -1,0 +1,100 @@
+{
+ "recordings": [
+  {
+   "sub": "sub-JJ",
+   "task": "intention",
+   "n_trials": 720,
+   "n_samples_per_trial": 3501,
+   "n_channels": 192,
+   "arrays": [
+    [
+     "MC",
+     96
+    ],
+    [
+     "PPC",
+     96
+    ]
+   ],
+   "float32_max_abs_err": 0.0002440806065351353,
+   "roundtrip_ok": true,
+   "duration_s": 2520.72
+  },
+  {
+   "sub": "sub-JJ",
+   "task": "observation",
+   "n_trials": 720,
+   "n_samples_per_trial": 3501,
+   "n_channels": 192,
+   "arrays": [
+    [
+     "MC",
+     96
+    ],
+    [
+     "PPC",
+     96
+    ]
+   ],
+   "float32_max_abs_err": 0.00024216810015786905,
+   "roundtrip_ok": true,
+   "duration_s": 2520.72
+  },
+  {
+   "sub": "sub-RD",
+   "task": "intention",
+   "n_trials": 720,
+   "n_samples_per_trial": 3501,
+   "n_channels": 256,
+   "arrays": [
+    [
+     "MC MED",
+     64
+    ],
+    [
+     "MC LAT",
+     64
+    ],
+    [
+     "PPC SMG",
+     64
+    ],
+    [
+     "PPC SPL",
+     64
+    ]
+   ],
+   "float32_max_abs_err": 0.00046576988825108856,
+   "roundtrip_ok": true,
+   "duration_s": 2520.72
+  },
+  {
+   "sub": "sub-RD",
+   "task": "observation",
+   "n_trials": 720,
+   "n_samples_per_trial": 3501,
+   "n_channels": 256,
+   "arrays": [
+    [
+     "MC MED",
+     64
+    ],
+    [
+     "MC LAT",
+     64
+    ],
+    [
+     "PPC SMG",
+     64
+    ],
+    [
+     "PPC SPL",
+     64
+    ]
+   ],
+   "float32_max_abs_err": 0.0004881074546574382,
+   "roundtrip_ok": true,
+   "duration_s": 2520.72
+  }
+ ]
+}

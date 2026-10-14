@@ -1,0 +1,18 @@
+{
+  "TaskName": "intention",
+  "TaskDescription": "Instructed (intended) actions: 2 hands x 3 actions (lift, slide, rotate) x 2 directions (12 conditions); tetraplegic BCI participant with Utah arrays in motor and posterior parietal cortex (Bougou et al., Cell 2026).",
+  "Instructions": "n/a",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGPlacementScheme": "Utah micro-electrode arrays: MC (96 ch), PPC (96 ch) (release elecMaps)",
+  "ElectricalStimulation": false,
+  "RecordingType": "epoched",
+  "EpochLength": 3.501,
+  "RecordingDuration": 2520.72,
+  "SEEGChannelCount": 192,
+  "ECOGChannelCount": 0,
+  "Manufacturer": "Blackrock Microsystems (Utah arrays)"
+}

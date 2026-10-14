@@ -1,0 +1,14 @@
+{
+  "participant_id": {
+    "Description": "participant code used in the release README and article"
+  },
+  "age": {
+    "Description": "not in the release"
+  },
+  "sex": {
+    "Description": "not in the release"
+  },
+  "arrays": {
+    "Description": "Utah arrays in the LFP data (release elecMaps)"
+  }
+}

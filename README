@@ -1,0 +1,13 @@
+# Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)
+
+Two tetraplegic participants of a BCI clinical study (JJ: two 96-channel Utah arrays, MC and PPC/SPL; RD: four 64-channel arrays, MCM, MCL,
+SPL, SMG), Main Experiment, two task formats: `task-intention` (instructed actions) and `task-observation` (observed actions); 12 conditions
+(hand x action x direction). 2.80 h of epoched LFP at 1 kHz.
+
+- Data: the release `lfp_concatenated` (trials x 3.5 s; the first 500 ms of each trial are baseline) written as BrainVision float32 with the
+  trials back-to-back (`trial_index`, condition and `baseline_end` rows in events.tsv). The authors concatenated sessions; session boundaries
+  are not in the release. Amplitude unit is not stated (units n/a; values as released).
+- Channels are named `<array><electrode>` from the release `elecMaps`; channel type SEEG (penetrating micro-electrode arrays), group = array.
+- Not converted: spike data (100 ms bins, net-normalised to baseline, Trials x Bins x Units) and eye tracking; the Dissociation Experiments
+  (spikes only); code. No electrode coordinates, age or sex are released.
+- Licence CC0-1.0 (CaltechDATA record).

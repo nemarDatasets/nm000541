@@ -1,0 +1,39 @@
+{
+  "Name": "Hierarchical and context-dependent encoding of actions in human posterior parietal and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Bougou V",
+    "Gamez J",
+    "Rosario ER",
+    "Liu C",
+    "Pejsa K",
+    "Bari A",
+    "Andersen RA"
+  ],
+  "HowToAcknowledge": "Cite Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex. Cell (2026), and the CaltechDATA record https://data.caltech.edu/records/6bhj2-vy860.",
+  "ReferencesAndLinks": [
+    "https://data.caltech.edu/records/6bhj2-vy860"
+  ],
+  "Keywords": [
+    "Utah array",
+    "posterior parietal cortex",
+    "motor cortex",
+    "action observation",
+    "brain-computer interface",
+    "local field potential"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.caltech.edu/records/6bhj2-vy860",
+      "Version": "data_and_code.zip (md5 fab221939882abead4c4fbfaf0ec6a81, downloaded 2026-10-14)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "c1014s7_conv_agg1.py",
+      "Description": "Release lfp_concatenated trial cubes (1 kHz) written as BrainVision float32 epochs back-to-back; condition labels as events; array membership from elecMaps. Code in code/."
+    }
+  ]
+}
