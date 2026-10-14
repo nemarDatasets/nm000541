@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bougou V": {},
+    "Gamez J": {},
+    "Rosario ER": {},
+    "Liu C": {},
+    "Pejsa K": {},
+    "Bari A": {},
+    "Andersen RA": {}
+  },
+  "title": "Hierarchical and context-dependent encoding of actions in human posterior parietal and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000541",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000541",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "8.41 GB (9 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Utah-array local field potential recordings from two tetraplegic participants in a brain-computer interface clinical study, with arrays in motor cortex and posterior parietal cortex (superior parietal lobule and supramarginal gyrus). Participants performed instructed (intention) and observed action tasks across 12 conditions defined by hand, action, and direction. The release contains about 2.80 hours of epoched LFP at 1 kHz, converted to BIDS with condition labels as events. The amplitude unit is not stated in the source release, so values are given as released (units n/a).",
+  "methods_description": "Released trial-aligned LFP (3.5 s per trial, first 500 ms baseline, 1 kHz) from 96-channel and 64-channel Utah arrays was written as BrainVision float32 epochs concatenated back-to-back. Channel names derive from the release electrode maps, and condition labels are stored as events. Two task formats were used: intention (instructed actions) and observation (observed actions).",
+  "keywords": [
+    {
+      "term": "Local field potential"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "Posterior parietal cortex"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Quadriplegia",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Parietal Lobe",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Action observation"
+    }
+  ],
+  "source_hash": "a58f6aac0cac3806cca37e5ba9b70fe13d2f4756a82513c96c1b7d8840df8cc5"
+}
