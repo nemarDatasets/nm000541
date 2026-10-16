@@ -1,2 +1,5 @@
+1.0.1 2026-10-16
+  - sub-JJ: LFP columns 97-192 are the PPC array, electrodes 1-96 (release elecMaps gives PPC as channels 129-224 of a 256-channel numbering while the LFP holds 192 columns). They were named ch097-ch128 (group n/a) and PPC001-PPC064; now PPC001-PPC096, group PPC, in channels.tsv, electrodes.tsv and the two sub-JJ BrainVision .vhdr headers; README channel-naming note; code/c1014s7_conv_agg1.py renumbers elecMaps indices when they exceed the LFP column count. Reported by Julien (list of 16 Oct 2026).
+
 1.0.0 2026-10-14
   - BIDS conversion of the LFP part of CaltechDATA 6bhj2-vy860 for NEMAR (convert_20261014 slice 7).

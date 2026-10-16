@@ -1,193 +1,193 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-MC001	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 1 (release elecMaps); LFP channel 1
-MC002	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 2 (release elecMaps); LFP channel 2
-MC003	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 3 (release elecMaps); LFP channel 3
-MC004	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 4 (release elecMaps); LFP channel 4
-MC005	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 5 (release elecMaps); LFP channel 5
-MC006	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 6 (release elecMaps); LFP channel 6
-MC007	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 7 (release elecMaps); LFP channel 7
-MC008	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 8 (release elecMaps); LFP channel 8
-MC009	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 9 (release elecMaps); LFP channel 9
-MC010	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 10 (release elecMaps); LFP channel 10
-MC011	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 11 (release elecMaps); LFP channel 11
-MC012	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 12 (release elecMaps); LFP channel 12
-MC013	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 13 (release elecMaps); LFP channel 13
-MC014	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 14 (release elecMaps); LFP channel 14
-MC015	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 15 (release elecMaps); LFP channel 15
-MC016	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 16 (release elecMaps); LFP channel 16
-MC017	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 17 (release elecMaps); LFP channel 17
-MC018	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 18 (release elecMaps); LFP channel 18
-MC019	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 19 (release elecMaps); LFP channel 19
-MC020	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 20 (release elecMaps); LFP channel 20
-MC021	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 21 (release elecMaps); LFP channel 21
-MC022	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 22 (release elecMaps); LFP channel 22
-MC023	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 23 (release elecMaps); LFP channel 23
-MC024	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 24 (release elecMaps); LFP channel 24
-MC025	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 25 (release elecMaps); LFP channel 25
-MC026	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 26 (release elecMaps); LFP channel 26
-MC027	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 27 (release elecMaps); LFP channel 27
-MC028	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 28 (release elecMaps); LFP channel 28
-MC029	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 29 (release elecMaps); LFP channel 29
-MC030	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 30 (release elecMaps); LFP channel 30
-MC031	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 31 (release elecMaps); LFP channel 31
-MC032	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 32 (release elecMaps); LFP channel 32
-MC033	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 33 (release elecMaps); LFP channel 33
-MC034	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 34 (release elecMaps); LFP channel 34
-MC035	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 35 (release elecMaps); LFP channel 35
-MC036	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 36 (release elecMaps); LFP channel 36
-MC037	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 37 (release elecMaps); LFP channel 37
-MC038	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 38 (release elecMaps); LFP channel 38
-MC039	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 39 (release elecMaps); LFP channel 39
-MC040	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 40 (release elecMaps); LFP channel 40
-MC041	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 41 (release elecMaps); LFP channel 41
-MC042	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 42 (release elecMaps); LFP channel 42
-MC043	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 43 (release elecMaps); LFP channel 43
-MC044	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 44 (release elecMaps); LFP channel 44
-MC045	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 45 (release elecMaps); LFP channel 45
-MC046	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 46 (release elecMaps); LFP channel 46
-MC047	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 47 (release elecMaps); LFP channel 47
-MC048	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 48 (release elecMaps); LFP channel 48
-MC049	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 49 (release elecMaps); LFP channel 49
-MC050	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 50 (release elecMaps); LFP channel 50
-MC051	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 51 (release elecMaps); LFP channel 51
-MC052	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 52 (release elecMaps); LFP channel 52
-MC053	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 53 (release elecMaps); LFP channel 53
-MC054	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 54 (release elecMaps); LFP channel 54
-MC055	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 55 (release elecMaps); LFP channel 55
-MC056	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 56 (release elecMaps); LFP channel 56
-MC057	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 57 (release elecMaps); LFP channel 57
-MC058	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 58 (release elecMaps); LFP channel 58
-MC059	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 59 (release elecMaps); LFP channel 59
-MC060	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 60 (release elecMaps); LFP channel 60
-MC061	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 61 (release elecMaps); LFP channel 61
-MC062	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 62 (release elecMaps); LFP channel 62
-MC063	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 63 (release elecMaps); LFP channel 63
-MC064	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 64 (release elecMaps); LFP channel 64
-MC065	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 65 (release elecMaps); LFP channel 65
-MC066	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 66 (release elecMaps); LFP channel 66
-MC067	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 67 (release elecMaps); LFP channel 67
-MC068	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 68 (release elecMaps); LFP channel 68
-MC069	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 69 (release elecMaps); LFP channel 69
-MC070	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 70 (release elecMaps); LFP channel 70
-MC071	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 71 (release elecMaps); LFP channel 71
-MC072	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 72 (release elecMaps); LFP channel 72
-MC073	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 73 (release elecMaps); LFP channel 73
-MC074	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 74 (release elecMaps); LFP channel 74
-MC075	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 75 (release elecMaps); LFP channel 75
-MC076	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 76 (release elecMaps); LFP channel 76
-MC077	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 77 (release elecMaps); LFP channel 77
-MC078	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 78 (release elecMaps); LFP channel 78
-MC079	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 79 (release elecMaps); LFP channel 79
-MC080	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 80 (release elecMaps); LFP channel 80
-MC081	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 81 (release elecMaps); LFP channel 81
-MC082	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 82 (release elecMaps); LFP channel 82
-MC083	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 83 (release elecMaps); LFP channel 83
-MC084	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 84 (release elecMaps); LFP channel 84
-MC085	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 85 (release elecMaps); LFP channel 85
-MC086	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 86 (release elecMaps); LFP channel 86
-MC087	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 87 (release elecMaps); LFP channel 87
-MC088	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 88 (release elecMaps); LFP channel 88
-MC089	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 89 (release elecMaps); LFP channel 89
-MC090	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 90 (release elecMaps); LFP channel 90
-MC091	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 91 (release elecMaps); LFP channel 91
-MC092	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 92 (release elecMaps); LFP channel 92
-MC093	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 93 (release elecMaps); LFP channel 93
-MC094	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 94 (release elecMaps); LFP channel 94
-MC095	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 95 (release elecMaps); LFP channel 95
-MC096	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 96 (release elecMaps); LFP channel 96
-ch097	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 97 (not in elecMaps)
-ch098	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 98 (not in elecMaps)
-ch099	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 99 (not in elecMaps)
-ch100	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 100 (not in elecMaps)
-ch101	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 101 (not in elecMaps)
-ch102	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 102 (not in elecMaps)
-ch103	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 103 (not in elecMaps)
-ch104	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 104 (not in elecMaps)
-ch105	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 105 (not in elecMaps)
-ch106	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 106 (not in elecMaps)
-ch107	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 107 (not in elecMaps)
-ch108	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 108 (not in elecMaps)
-ch109	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 109 (not in elecMaps)
-ch110	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 110 (not in elecMaps)
-ch111	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 111 (not in elecMaps)
-ch112	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 112 (not in elecMaps)
-ch113	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 113 (not in elecMaps)
-ch114	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 114 (not in elecMaps)
-ch115	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 115 (not in elecMaps)
-ch116	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 116 (not in elecMaps)
-ch117	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 117 (not in elecMaps)
-ch118	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 118 (not in elecMaps)
-ch119	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 119 (not in elecMaps)
-ch120	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 120 (not in elecMaps)
-ch121	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 121 (not in elecMaps)
-ch122	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 122 (not in elecMaps)
-ch123	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 123 (not in elecMaps)
-ch124	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 124 (not in elecMaps)
-ch125	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 125 (not in elecMaps)
-ch126	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 126 (not in elecMaps)
-ch127	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 127 (not in elecMaps)
-ch128	SEEG	n/a	n/a	n/a	1000.0	n/a	n/a	good	n/a	LFP channel 128 (not in elecMaps)
-PPC001	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 1 (release elecMaps); LFP channel 129
-PPC002	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 2 (release elecMaps); LFP channel 130
-PPC003	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 3 (release elecMaps); LFP channel 131
-PPC004	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 4 (release elecMaps); LFP channel 132
-PPC005	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 5 (release elecMaps); LFP channel 133
-PPC006	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 6 (release elecMaps); LFP channel 134
-PPC007	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 7 (release elecMaps); LFP channel 135
-PPC008	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 8 (release elecMaps); LFP channel 136
-PPC009	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 9 (release elecMaps); LFP channel 137
-PPC010	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 10 (release elecMaps); LFP channel 138
-PPC011	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 11 (release elecMaps); LFP channel 139
-PPC012	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 12 (release elecMaps); LFP channel 140
-PPC013	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 13 (release elecMaps); LFP channel 141
-PPC014	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 14 (release elecMaps); LFP channel 142
-PPC015	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 15 (release elecMaps); LFP channel 143
-PPC016	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 16 (release elecMaps); LFP channel 144
-PPC017	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 17 (release elecMaps); LFP channel 145
-PPC018	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 18 (release elecMaps); LFP channel 146
-PPC019	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 19 (release elecMaps); LFP channel 147
-PPC020	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 20 (release elecMaps); LFP channel 148
-PPC021	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 21 (release elecMaps); LFP channel 149
-PPC022	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 22 (release elecMaps); LFP channel 150
-PPC023	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 23 (release elecMaps); LFP channel 151
-PPC024	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 24 (release elecMaps); LFP channel 152
-PPC025	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 25 (release elecMaps); LFP channel 153
-PPC026	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 26 (release elecMaps); LFP channel 154
-PPC027	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 27 (release elecMaps); LFP channel 155
-PPC028	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 28 (release elecMaps); LFP channel 156
-PPC029	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 29 (release elecMaps); LFP channel 157
-PPC030	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 30 (release elecMaps); LFP channel 158
-PPC031	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 31 (release elecMaps); LFP channel 159
-PPC032	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 32 (release elecMaps); LFP channel 160
-PPC033	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 33 (release elecMaps); LFP channel 161
-PPC034	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 34 (release elecMaps); LFP channel 162
-PPC035	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 35 (release elecMaps); LFP channel 163
-PPC036	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 36 (release elecMaps); LFP channel 164
-PPC037	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 37 (release elecMaps); LFP channel 165
-PPC038	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 38 (release elecMaps); LFP channel 166
-PPC039	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 39 (release elecMaps); LFP channel 167
-PPC040	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 40 (release elecMaps); LFP channel 168
-PPC041	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 41 (release elecMaps); LFP channel 169
-PPC042	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 42 (release elecMaps); LFP channel 170
-PPC043	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 43 (release elecMaps); LFP channel 171
-PPC044	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 44 (release elecMaps); LFP channel 172
-PPC045	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 45 (release elecMaps); LFP channel 173
-PPC046	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 46 (release elecMaps); LFP channel 174
-PPC047	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 47 (release elecMaps); LFP channel 175
-PPC048	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 48 (release elecMaps); LFP channel 176
-PPC049	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 49 (release elecMaps); LFP channel 177
-PPC050	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 50 (release elecMaps); LFP channel 178
-PPC051	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 51 (release elecMaps); LFP channel 179
-PPC052	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 52 (release elecMaps); LFP channel 180
-PPC053	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 53 (release elecMaps); LFP channel 181
-PPC054	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 54 (release elecMaps); LFP channel 182
-PPC055	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 55 (release elecMaps); LFP channel 183
-PPC056	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 56 (release elecMaps); LFP channel 184
-PPC057	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 57 (release elecMaps); LFP channel 185
-PPC058	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 58 (release elecMaps); LFP channel 186
-PPC059	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 59 (release elecMaps); LFP channel 187
-PPC060	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 60 (release elecMaps); LFP channel 188
-PPC061	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 61 (release elecMaps); LFP channel 189
-PPC062	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 62 (release elecMaps); LFP channel 190
-PPC063	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 63 (release elecMaps); LFP channel 191
-PPC064	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 64 (release elecMaps); LFP channel 192
+MC001	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 1 (release elecMaps; MC indices 1-96); LFP channel 1
+MC002	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 2 (release elecMaps; MC indices 1-96); LFP channel 2
+MC003	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 3 (release elecMaps; MC indices 1-96); LFP channel 3
+MC004	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 4 (release elecMaps; MC indices 1-96); LFP channel 4
+MC005	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 5 (release elecMaps; MC indices 1-96); LFP channel 5
+MC006	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 6 (release elecMaps; MC indices 1-96); LFP channel 6
+MC007	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 7 (release elecMaps; MC indices 1-96); LFP channel 7
+MC008	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 8 (release elecMaps; MC indices 1-96); LFP channel 8
+MC009	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 9 (release elecMaps; MC indices 1-96); LFP channel 9
+MC010	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 10 (release elecMaps; MC indices 1-96); LFP channel 10
+MC011	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 11 (release elecMaps; MC indices 1-96); LFP channel 11
+MC012	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 12 (release elecMaps; MC indices 1-96); LFP channel 12
+MC013	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 13 (release elecMaps; MC indices 1-96); LFP channel 13
+MC014	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 14 (release elecMaps; MC indices 1-96); LFP channel 14
+MC015	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 15 (release elecMaps; MC indices 1-96); LFP channel 15
+MC016	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 16 (release elecMaps; MC indices 1-96); LFP channel 16
+MC017	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 17 (release elecMaps; MC indices 1-96); LFP channel 17
+MC018	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 18 (release elecMaps; MC indices 1-96); LFP channel 18
+MC019	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 19 (release elecMaps; MC indices 1-96); LFP channel 19
+MC020	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 20 (release elecMaps; MC indices 1-96); LFP channel 20
+MC021	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 21 (release elecMaps; MC indices 1-96); LFP channel 21
+MC022	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 22 (release elecMaps; MC indices 1-96); LFP channel 22
+MC023	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 23 (release elecMaps; MC indices 1-96); LFP channel 23
+MC024	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 24 (release elecMaps; MC indices 1-96); LFP channel 24
+MC025	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 25 (release elecMaps; MC indices 1-96); LFP channel 25
+MC026	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 26 (release elecMaps; MC indices 1-96); LFP channel 26
+MC027	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 27 (release elecMaps; MC indices 1-96); LFP channel 27
+MC028	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 28 (release elecMaps; MC indices 1-96); LFP channel 28
+MC029	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 29 (release elecMaps; MC indices 1-96); LFP channel 29
+MC030	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 30 (release elecMaps; MC indices 1-96); LFP channel 30
+MC031	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 31 (release elecMaps; MC indices 1-96); LFP channel 31
+MC032	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 32 (release elecMaps; MC indices 1-96); LFP channel 32
+MC033	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 33 (release elecMaps; MC indices 1-96); LFP channel 33
+MC034	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 34 (release elecMaps; MC indices 1-96); LFP channel 34
+MC035	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 35 (release elecMaps; MC indices 1-96); LFP channel 35
+MC036	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 36 (release elecMaps; MC indices 1-96); LFP channel 36
+MC037	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 37 (release elecMaps; MC indices 1-96); LFP channel 37
+MC038	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 38 (release elecMaps; MC indices 1-96); LFP channel 38
+MC039	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 39 (release elecMaps; MC indices 1-96); LFP channel 39
+MC040	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 40 (release elecMaps; MC indices 1-96); LFP channel 40
+MC041	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 41 (release elecMaps; MC indices 1-96); LFP channel 41
+MC042	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 42 (release elecMaps; MC indices 1-96); LFP channel 42
+MC043	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 43 (release elecMaps; MC indices 1-96); LFP channel 43
+MC044	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 44 (release elecMaps; MC indices 1-96); LFP channel 44
+MC045	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 45 (release elecMaps; MC indices 1-96); LFP channel 45
+MC046	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 46 (release elecMaps; MC indices 1-96); LFP channel 46
+MC047	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 47 (release elecMaps; MC indices 1-96); LFP channel 47
+MC048	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 48 (release elecMaps; MC indices 1-96); LFP channel 48
+MC049	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 49 (release elecMaps; MC indices 1-96); LFP channel 49
+MC050	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 50 (release elecMaps; MC indices 1-96); LFP channel 50
+MC051	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 51 (release elecMaps; MC indices 1-96); LFP channel 51
+MC052	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 52 (release elecMaps; MC indices 1-96); LFP channel 52
+MC053	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 53 (release elecMaps; MC indices 1-96); LFP channel 53
+MC054	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 54 (release elecMaps; MC indices 1-96); LFP channel 54
+MC055	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 55 (release elecMaps; MC indices 1-96); LFP channel 55
+MC056	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 56 (release elecMaps; MC indices 1-96); LFP channel 56
+MC057	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 57 (release elecMaps; MC indices 1-96); LFP channel 57
+MC058	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 58 (release elecMaps; MC indices 1-96); LFP channel 58
+MC059	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 59 (release elecMaps; MC indices 1-96); LFP channel 59
+MC060	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 60 (release elecMaps; MC indices 1-96); LFP channel 60
+MC061	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 61 (release elecMaps; MC indices 1-96); LFP channel 61
+MC062	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 62 (release elecMaps; MC indices 1-96); LFP channel 62
+MC063	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 63 (release elecMaps; MC indices 1-96); LFP channel 63
+MC064	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 64 (release elecMaps; MC indices 1-96); LFP channel 64
+MC065	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 65 (release elecMaps; MC indices 1-96); LFP channel 65
+MC066	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 66 (release elecMaps; MC indices 1-96); LFP channel 66
+MC067	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 67 (release elecMaps; MC indices 1-96); LFP channel 67
+MC068	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 68 (release elecMaps; MC indices 1-96); LFP channel 68
+MC069	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 69 (release elecMaps; MC indices 1-96); LFP channel 69
+MC070	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 70 (release elecMaps; MC indices 1-96); LFP channel 70
+MC071	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 71 (release elecMaps; MC indices 1-96); LFP channel 71
+MC072	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 72 (release elecMaps; MC indices 1-96); LFP channel 72
+MC073	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 73 (release elecMaps; MC indices 1-96); LFP channel 73
+MC074	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 74 (release elecMaps; MC indices 1-96); LFP channel 74
+MC075	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 75 (release elecMaps; MC indices 1-96); LFP channel 75
+MC076	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 76 (release elecMaps; MC indices 1-96); LFP channel 76
+MC077	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 77 (release elecMaps; MC indices 1-96); LFP channel 77
+MC078	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 78 (release elecMaps; MC indices 1-96); LFP channel 78
+MC079	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 79 (release elecMaps; MC indices 1-96); LFP channel 79
+MC080	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 80 (release elecMaps; MC indices 1-96); LFP channel 80
+MC081	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 81 (release elecMaps; MC indices 1-96); LFP channel 81
+MC082	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 82 (release elecMaps; MC indices 1-96); LFP channel 82
+MC083	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 83 (release elecMaps; MC indices 1-96); LFP channel 83
+MC084	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 84 (release elecMaps; MC indices 1-96); LFP channel 84
+MC085	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 85 (release elecMaps; MC indices 1-96); LFP channel 85
+MC086	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 86 (release elecMaps; MC indices 1-96); LFP channel 86
+MC087	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 87 (release elecMaps; MC indices 1-96); LFP channel 87
+MC088	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 88 (release elecMaps; MC indices 1-96); LFP channel 88
+MC089	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 89 (release elecMaps; MC indices 1-96); LFP channel 89
+MC090	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 90 (release elecMaps; MC indices 1-96); LFP channel 90
+MC091	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 91 (release elecMaps; MC indices 1-96); LFP channel 91
+MC092	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 92 (release elecMaps; MC indices 1-96); LFP channel 92
+MC093	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 93 (release elecMaps; MC indices 1-96); LFP channel 93
+MC094	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 94 (release elecMaps; MC indices 1-96); LFP channel 94
+MC095	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 95 (release elecMaps; MC indices 1-96); LFP channel 95
+MC096	SEEG	n/a	n/a	n/a	1000.0	n/a	MC	good	n/a	Utah array MC electrode 96 (release elecMaps; MC indices 1-96); LFP channel 96
+PPC001	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 1 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 97
+PPC002	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 2 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 98
+PPC003	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 3 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 99
+PPC004	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 4 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 100
+PPC005	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 5 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 101
+PPC006	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 6 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 102
+PPC007	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 7 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 103
+PPC008	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 8 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 104
+PPC009	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 9 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 105
+PPC010	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 10 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 106
+PPC011	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 11 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 107
+PPC012	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 12 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 108
+PPC013	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 13 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 109
+PPC014	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 14 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 110
+PPC015	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 15 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 111
+PPC016	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 16 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 112
+PPC017	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 17 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 113
+PPC018	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 18 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 114
+PPC019	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 19 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 115
+PPC020	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 20 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 116
+PPC021	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 21 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 117
+PPC022	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 22 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 118
+PPC023	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 23 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 119
+PPC024	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 24 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 120
+PPC025	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 25 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 121
+PPC026	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 26 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 122
+PPC027	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 27 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 123
+PPC028	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 28 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 124
+PPC029	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 29 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 125
+PPC030	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 30 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 126
+PPC031	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 31 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 127
+PPC032	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 32 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 128
+PPC033	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 33 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 129
+PPC034	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 34 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 130
+PPC035	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 35 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 131
+PPC036	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 36 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 132
+PPC037	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 37 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 133
+PPC038	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 38 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 134
+PPC039	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 39 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 135
+PPC040	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 40 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 136
+PPC041	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 41 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 137
+PPC042	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 42 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 138
+PPC043	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 43 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 139
+PPC044	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 44 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 140
+PPC045	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 45 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 141
+PPC046	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 46 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 142
+PPC047	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 47 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 143
+PPC048	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 48 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 144
+PPC049	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 49 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 145
+PPC050	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 50 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 146
+PPC051	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 51 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 147
+PPC052	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 52 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 148
+PPC053	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 53 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 149
+PPC054	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 54 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 150
+PPC055	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 55 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 151
+PPC056	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 56 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 152
+PPC057	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 57 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 153
+PPC058	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 58 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 154
+PPC059	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 59 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 155
+PPC060	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 60 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 156
+PPC061	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 61 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 157
+PPC062	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 62 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 158
+PPC063	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 63 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 159
+PPC064	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 64 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 160
+PPC065	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 65 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 161
+PPC066	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 66 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 162
+PPC067	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 67 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 163
+PPC068	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 68 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 164
+PPC069	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 69 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 165
+PPC070	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 70 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 166
+PPC071	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 71 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 167
+PPC072	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 72 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 168
+PPC073	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 73 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 169
+PPC074	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 74 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 170
+PPC075	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 75 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 171
+PPC076	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 76 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 172
+PPC077	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 77 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 173
+PPC078	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 78 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 174
+PPC079	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 79 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 175
+PPC080	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 80 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 176
+PPC081	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 81 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 177
+PPC082	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 82 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 178
+PPC083	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 83 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 179
+PPC084	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 84 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 180
+PPC085	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 85 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 181
+PPC086	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 86 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 182
+PPC087	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 87 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 183
+PPC088	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 88 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 184
+PPC089	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 89 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 185
+PPC090	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 90 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 186
+PPC091	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 91 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 187
+PPC092	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 92 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 188
+PPC093	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 93 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 189
+PPC094	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 94 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 190
+PPC095	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 95 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 191
+PPC096	SEEG	n/a	n/a	n/a	1000.0	n/a	PPC	good	n/a	Utah array PPC electrode 96 (release elecMaps; PPC indices 129-224 of a 256-channel numbering = LFP columns 97-192); LFP channel 192

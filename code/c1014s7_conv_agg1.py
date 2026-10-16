@@ -47,6 +47,13 @@ for P in ("JJ", "RD"):
         ntr, nt, nch = ds.shape
         assert ntr == len(labels), (ds.shape, len(labels))
         chan_arr = {}
+        if max(max(ix) for _, ix in arrays) > nch and sum(len(ix) for _, ix in arrays) == nch:
+            # julien-fixes-1016: elecMaps indices are in a wider amplifier numbering (JJ: PPC = 129-224 of 256 while the LFP
+            # holds 192 columns); the LFP columns are the arrays' channels in elecMaps order, so renumber them 1..nch.
+            _c = 0; _arr2 = []
+            for nm, idx in sorted(arrays, key=lambda a: min(a[1])):
+                _arr2.append((nm, list(range(_c + 1, _c + len(idx) + 1)))); _c += len(idx)
+            arrays = _arr2
         for nm, idx in arrays:
             for k, c in enumerate(idx):
                 chan_arr[c] = (nm, k + 1)
