@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (Bougou-2026-hierarchical-10.1016/j.cell.2026.07.032)",
-  "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants in a brain-computer interface clinical study, with arrays implanted in posterior parietal cortex and motor cortex. Participants performed instructed (intention) and observed action tasks spanning 12 conditions (hand x action x direction). The release contains about 2.80 hours of epoched LFP sampled at 1 kHz, supporting study of hierarchical and context-dependent encoding of actions.",
-  "methods_description": "Recordings used 96-channel Utah arrays (MC and PPC/SPL) in one participant and four 64-channel arrays (MCM, MCL, SPL, SMG) in the other. Trials of 3.5 s, with the first 500 ms as baseline, were sampled at 1 kHz and written as BrainVision float32 with concatenated trials. Condition labels are stored as events.",
+  "description": "Local field potential recordings from Utah microelectrode arrays implanted in the posterior parietal and motor cortex of two tetraplegic participants in a brain-computer interface clinical study. Participants performed instructed (intention) and observed (observation) actions across 12 conditions defined by hand, action, and direction. The release provides 2.80 hours of epoched LFP at 1 kHz in BIDS format, converted from the CaltechDATA record.",
+  "methods_description": "LFP was recorded at 1 kHz with Utah arrays (participant JJ: two 96-channel arrays in motor cortex and PPC/SPL; participant RD: four 64-channel arrays in MCM, MCL, SPL, SMG). Trials were 3.5 s long, with the first 500 ms as baseline, and were written as BrainVision float32 with trials concatenated back-to-back and condition labels as events.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,9 +20,6 @@
       "term": "Utah array"
     },
     {
-      "term": "local field potential"
-    },
-    {
       "term": "posterior parietal cortex"
     },
     {
@@ -31,10 +28,20 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
+      "term": "Parietal Lobe",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010296"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020522"
+    },
+    {
       "term": "action observation"
     },
     {
-      "term": "brain-computer interface"
+      "term": "local field potential"
     }
   ],
   "related_identifiers": [
@@ -60,7 +67,7 @@
     "ieeg"
   ],
   "sizes": [
-    "8.41 GB (9 files)"
+    "8.41 GB (11 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dcb50ed2e9bad62c0f7ca63c03098b5630777872c9ead087e1523c0e6b776946"
+  "source_hash": "a46711fae18904e3c6789186883a450eec9c98775fbf08a0fb3091a793c1a9b3"
 }
