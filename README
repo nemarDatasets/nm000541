@@ -13,3 +13,13 @@ SPL, SMG), Main Experiment, two task formats: `task-intention` (instructed actio
 - Not converted: spike data (100 ms bins, net-normalised to baseline, Trials x Bins x Units) and eye tracking; the Dissociation Experiments
   (spikes only); code. No electrode coordinates, age or sex are released.
 - Licence CC0-1.0 (CaltechDATA record).
+
+## What the numbers are (updated 19 Oct 2026)
+
+Units stay `n/a`. The values are the release's `lfp_concatenated` arrays copied unchanged (processed Utah-array LFP, 1 kHz). The
+CaltechDATA record, its code README and the article (Bougou et al.; Blackrock NeuroPort, LFP at 1 kHz) do not state their unit.
+They are continuous floats, neither integers nor multiples of 0.25, so they are not Blackrock A/D counts as stored, and
+quantisation cannot tell their scale. Measured on 18 Oct 2026: robust SD per trial JJ 25-56 (some observation blocks 140-165),
+RD 100-152; sample-to-sample noise 22-29. Read as µV these magnitudes are plausible for Utah-array LFP (as 0.25 µV counts they
+would be 6-40 µV, low for LFP), but that is an inference, not a statement of the release, and a single scale across the
+concatenated sessions is not documented. MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data()` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6). If you assume µV, multiply the MNE values by 1e-6 to obtain volts.

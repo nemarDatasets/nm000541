@@ -2,7 +2,7 @@
   "Name": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (Bougou-2026-hierarchical-10.1016/j.cell.2026.07.032)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC0-1.0",
   "Authors": [
     "Bougou V",
