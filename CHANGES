@@ -1,3 +1,6 @@
+1.0.3 2026-10-30
+  - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement (fixall-A). Data files unchanged.
+
 1.0.2 2026-10-19
   - Documentation: what the LFP numbers are (release floats, unit not stated; plausibly µV, unverified), how MNE reads units n/a, channels.tsv descriptions; units stay n/a, data unchanged (fix-20261019).
 
