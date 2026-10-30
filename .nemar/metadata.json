@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (Bougou-2026-hierarchical-10.1016/j.cell.2026.07.032)",
-  "description": "Utah-array local field potential recordings from two tetraplegic participants in a brain-computer interface clinical study, with arrays in posterior parietal and motor cortex. Participants performed instructed (intended) actions and observed actions across 12 conditions (hand x action x direction). The release contains 2.80 hours of epoched LFP at 1 kHz, converted to BIDS from the CaltechDATA record accompanying the Cell article.",
-  "methods_description": "Two participants were implanted with Utah arrays: JJ with two 96-channel arrays in motor cortex and PPC/SPL, and RD with four 64-channel arrays in MCM, MCL, SPL and SMG. LFP was recorded at 1 kHz in trials of 3.5 s, the first 500 ms being baseline, across 12 conditions in intention and observation task formats. Trials were written back-to-back as BrainVision float32 with condition labels as events.",
+  "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants enrolled in a brain-machine interface clinical trial. Arrays were implanted in posterior parietal cortex (SPL/SMG) and motor cortex. Participants performed instructed (intention) and observed action tasks across 12 conditions (hand x action x direction). The dataset contains 2.80 hours of epoched LFP at 1 kHz, supporting study of hierarchical and context-dependent action encoding.",
+  "methods_description": "Utah microelectrode arrays (two 96-channel arrays in participant JJ; four 64-channel arrays in participant RD) recorded LFP at 1 kHz (Blackrock NeuroPort). Trials of 3.5 s, with the first 500 ms as baseline, were concatenated and written as BrainVision float32 with condition labels as events. Tasks were an intention task (instructed actions) and an observation task (observed actions).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,10 @@
   },
   "keywords": [
     {
-      "term": "Utah array"
+      "term": "local field potential"
     },
     {
-      "term": "local field potential"
+      "term": "Utah array"
     },
     {
       "term": "posterior parietal cortex"
@@ -34,7 +34,13 @@
       "term": "action observation"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "intracortical recording"
     }
   ],
   "related_identifiers": [
@@ -71,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "228f58a5f221c69107db6a65610e655da700881c48cefb91dfcda01312a593eb"
+  "source_hash": "0cb80bceb35bfed9f07e8a5182263ddbc09bcd97ce99f067baaeeeefaa9cb795"
 }
