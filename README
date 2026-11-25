@@ -31,3 +31,7 @@ From the article (Methods, Participants): Bougou V, Gamez J, Rosario ER, Liu C, 
 > Participants JJ and RD are right-handed males (ages 55 and 40) enrolled in a brain–machine interface (BMI) clinical trial (clinicaltrials.gov identifier: NCT01958086), approved by the institutional review boards of Caltech, Casa Colina Hospital, and UCLA.
 
 `EthicsApprovals` in dataset_description.json gives the board and protocol number as printed there.
+
+## Ethics
+
+Approved by the Institutional Review Boards of Caltech, Casa Colina Hospital, and UCLA (ClinicalTrials.gov: NCT01958086). Quoted verbatim from Bougou et al. (2026), *Cell* (https://doi.org/10.1016/j.cell.2026.07.032, STAR Methods): "Participants JJ and RD are right-handed males (ages 55 and 40) enrolled in a brain-machine interface (BMI) clinical trial (clinicaltrials.gov identifier: NCT01958086), approved by the institutional review boards of Caltech, Casa Colina Hospital, and UCLA."

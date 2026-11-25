@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (Bougou-2026-hierarchical-10.1016/j.cell.2026.07.032)",
+  "title": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP",
   "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants enrolled in a brain-machine interface clinical trial. Arrays were implanted in posterior parietal cortex (SPL/SMG) and motor cortex. Participants performed instructed (intention) and observed action tasks across 12 conditions (hand x action x direction). The dataset contains 2.80 hours of epoched LFP at 1 kHz, supporting study of hierarchical and context-dependent action encoding.",
   "methods_description": "Utah microelectrode arrays (two 96-channel arrays in participant JJ; four 64-channel arrays in participant RD) recorded LFP at 1 kHz (Blackrock NeuroPort). Trials of 3.5 s, with the first 500 ms as baseline, were concatenated and written as BrainVision float32 with condition labels as events. Tasks were an intention task (instructed actions) and an observation task (observed actions).",
   "license": "CC0-1.0",

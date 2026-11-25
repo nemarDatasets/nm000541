@@ -1,8 +1,8 @@
 {
-  "Name": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (Bougou-2026-hierarchical-10.1016/j.cell.2026.07.032)",
+  "Name": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC0-1.0",
   "Authors": [
     "Bougou V",
@@ -15,7 +15,8 @@
   ],
   "HowToAcknowledge": "Cite Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex. Cell (2026), and the CaltechDATA record https://data.caltech.edu/records/6bhj2-vy860.",
   "ReferencesAndLinks": [
-    "https://data.caltech.edu/records/6bhj2-vy860"
+    "https://data.caltech.edu/records/6bhj2-vy860",
+    "https://doi.org/10.1016/j.cell.2026.07.032"
   ],
   "Keywords": [
     "Utah array",
@@ -38,6 +39,6 @@
     }
   ],
   "EthicsApprovals": [
-    "Institutional review boards of Caltech, Casa Colina Hospital, and UCLA (BMI clinical trial, clinicaltrials.gov NCT01958086)"
+    "Institutional Review Boards of Caltech, Casa Colina Hospital, and UCLA (ClinicalTrials.gov identifier: NCT01958086). Quoted from Bougou et al. (2026), Cell, doi:10.1016/j.cell.2026.07.032, STAR Methods (Experimental model and study participant details): \"Participants JJ and RD are right-handed males (ages 55 and 40) enrolled in a brain-machine interface (BMI) clinical trial (clinicaltrials.gov identifier: NCT01958086), approved by the institutional review boards of Caltech, Casa Colina Hospital, and UCLA.\""
   ]
 }
