@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP",
-  "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants enrolled in a brain-machine interface clinical trial. Arrays were implanted in posterior parietal cortex (SPL/SMG) and motor cortex. Participants performed instructed (intention) and observed action tasks across 12 conditions (hand x action x direction). The dataset contains 2.80 hours of epoched LFP at 1 kHz, supporting study of hierarchical and context-dependent action encoding.",
-  "methods_description": "Utah microelectrode arrays (two 96-channel arrays in participant JJ; four 64-channel arrays in participant RD) recorded LFP at 1 kHz (Blackrock NeuroPort). Trials of 3.5 s, with the first 500 ms as baseline, were concatenated and written as BrainVision float32 with condition labels as events. Tasks were an intention task (instructed actions) and an observation task (observed actions).",
+  "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants enrolled in a brain-machine interface clinical trial, with arrays in human posterior parietal cortex and motor cortex. Participants performed instructed (intention) and observed (observation) actions across 12 conditions (hand x action x direction). The release contains about 2.8 hours of epoched LFP at 1 kHz, converted to BIDS in BrainVision format.",
+  "methods_description": "Two participants were implanted with Utah arrays: JJ with two 96-channel arrays in motor cortex and PPC/SPL, and RD with four 64-channel arrays (MCM, MCL, SPL, SMG). LFP was recorded with a Blackrock NeuroPort system at 1 kHz. Trials of 3.5 s, with a 500 ms baseline, were concatenated and written as BrainVision float32 with condition labels as events.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,10 @@
   },
   "keywords": [
     {
-      "term": "local field potential"
+      "term": "Utah array"
     },
     {
-      "term": "Utah array"
+      "term": "local field potential"
     },
     {
       "term": "posterior parietal cortex"
@@ -77,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0cb80bceb35bfed9f07e8a5182263ddbc09bcd97ce99f067baaeeeefaa9cb795"
+  "source_hash": "f9ce3b2ac628579a398eadac0c5b1f66c1a8e5cbfc80d5664cadce0f487917c7"
 }
