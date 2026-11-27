@@ -29,7 +29,8 @@
   "SourceDatasets": [
     {
       "URL": "https://data.caltech.edu/records/6bhj2-vy860",
-      "Version": "data_and_code.zip (md5 fab221939882abead4c4fbfaf0ec6a81, downloaded 2026-10-14)"
+      "Version": "data_and_code.zip (md5 fab221939882abead4c4fbfaf0ec6a81, downloaded 2026-10-14)",
+      "DOI": "doi:10.22002/6bhj2-vy860"
     }
   ],
   "GeneratedBy": [
