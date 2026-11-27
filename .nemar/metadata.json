@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP",
-  "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants enrolled in a brain-machine interface clinical trial, with arrays in human posterior parietal cortex and motor cortex. Participants performed instructed (intention) and observed (observation) actions across 12 conditions (hand x action x direction). The release contains about 2.8 hours of epoched LFP at 1 kHz, converted to BIDS in BrainVision format.",
-  "methods_description": "Two participants were implanted with Utah arrays: JJ with two 96-channel arrays in motor cortex and PPC/SPL, and RD with four 64-channel arrays (MCM, MCL, SPL, SMG). LFP was recorded with a Blackrock NeuroPort system at 1 kHz. Trials of 3.5 s, with a 500 ms baseline, were concatenated and written as BrainVision float32 with condition labels as events.",
+  "description": "Utah-array local field potential (LFP) recordings from two tetraplegic participants in a brain-computer interface clinical trial, with arrays in human posterior parietal and motor cortex. Participants performed instructed (intention) and observed action tasks across 12 conditions (hand x action x direction). The dataset contains about 2.8 hours of epoched LFP at 1 kHz, converted to BIDS from the CaltechDATA release.",
+  "methods_description": "Two participants (JJ: two 96-channel Utah arrays in motor cortex and PPC/SPL; RD: four 64-channel arrays in MCM, MCL, SPL and SMG) performed intention and observation tasks. LFP was recorded at 1 kHz with Blackrock NeuroPort. Trials last 3.5 s, with the first 500 ms as baseline, and are written as concatenated BrainVision float32 epochs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,13 +34,7 @@
       "term": "action observation"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "intracortical recording"
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -58,6 +52,11 @@
       "identifier": "10.1016/j.cell.2026.07.032",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.22002/6bhj2-vy860",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -77,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f9ce3b2ac628579a398eadac0c5b1f66c1a8e5cbfc80d5664cadce0f487917c7"
+  "source_hash": "445d7e34c1d17c335c91995bae032bedc4d06e84d35096c6aa34c169552713a8"
 }
