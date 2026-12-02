@@ -41,5 +41,6 @@
   ],
   "EthicsApprovals": [
     "Institutional Review Boards of Caltech, Casa Colina Hospital, and UCLA (ClinicalTrials.gov identifier: NCT01958086). Quoted from Bougou et al. (2026), Cell, doi:10.1016/j.cell.2026.07.032, STAR Methods (Experimental model and study participant details): \"Participants JJ and RD are right-handed males (ages 55 and 40) enrolled in a brain-machine interface (BMI) clinical trial (clinicaltrials.gov identifier: NCT01958086), approved by the institutional review boards of Caltech, Casa Colina Hospital, and UCLA.\""
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000541"
 }
