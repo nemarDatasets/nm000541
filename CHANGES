@@ -1,3 +1,11 @@
+1.0.5 2026-12-02
+  - Enrichment: Name 'Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-11-25
   - Added verified EthicsApprovals from primary paper (https://doi.org/10.1016/j.cell.2026.07.032) to dataset_description.json and README Ethics section.
   - Removed trailing citation slug from dataset_description.json Name (now 'Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP') and bumped Version to 1.0.4.

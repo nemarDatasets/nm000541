@@ -1,8 +1,8 @@
 {
-  "Name": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP",
+  "Name": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "License": "CC0-1.0",
   "Authors": [
     "Bougou V",
@@ -30,7 +30,7 @@
     {
       "URL": "https://data.caltech.edu/records/6bhj2-vy860",
       "Version": "data_and_code.zip (md5 fab221939882abead4c4fbfaf0ec6a81, downloaded 2026-10-14)",
-      "DOI": "doi:10.22002/6bhj2-vy860"
+      "DOI": "10.22002/6bhj2-vy860"
     }
   ],
   "GeneratedBy": [
