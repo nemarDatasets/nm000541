@@ -1,3 +1,8 @@
+1.0.6 2026-12-02
+  - Set dataset_description.json Name and README title to the exact CaltechDATA release title 'Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex' (doi:10.22002/6bhj2-vy860), keeping the Utah-array LFP description in the README.
+  - Deduplicated the README Ethics section, updated the README Citation title to match, and corrected the Licence status line to reflect the explicit CC0-1.0 licence on CaltechDATA. No data file changed.
+  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+
 1.0.5 2026-12-02
   - Enrichment: Name 'Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP' -> author title.
   - Enrichment: SourceDatasets DOI bare.

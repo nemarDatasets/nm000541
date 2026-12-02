@@ -1,4 +1,4 @@
-# Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)
+# Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex
 
 Two tetraplegic participants of a BCI clinical study (JJ: two 96-channel Utah arrays, MC and PPC/SPL; RD: four 64-channel arrays, MCM, MCL,
 SPL, SMG), Main Experiment, two task formats: `task-intention` (instructed actions) and `task-observation` (observed actions); 12 conditions
@@ -32,17 +32,14 @@ From the article (Methods, Participants): Bougou V, Gamez J, Rosario ER, Liu C, 
 
 `EthicsApprovals` in dataset_description.json gives the board and protocol number as printed there.
 
-## Ethics
-
-Approved by the Institutional Review Boards of Caltech, Casa Colina Hospital, and UCLA (ClinicalTrials.gov: NCT01958086). Quoted verbatim from Bougou et al. (2026), *Cell* (https://doi.org/10.1016/j.cell.2026.07.032, STAR Methods): "Participants JJ and RD are right-handed males (ages 55 and 40) enrolled in a brain-machine interface (BMI) clinical trial (clinicaltrials.gov identifier: NCT01958086), approved by the institutional review boards of Caltech, Casa Colina Hospital, and UCLA."
 
 ## Citation and contact
 
-Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)". https://data.caltech.edu/records/6bhj2-vy860. This deposit is a signal-identical BIDS conversion of that release.
+Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. "Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex". CaltechDATA (https://doi.org/10.22002/6bhj2-vy860, https://data.caltech.edu/records/6bhj2-vy860); Cell (2026), https://doi.org/10.1016/j.cell.2026.07.032. This deposit is a signal-identical BIDS conversion of the Utah-array LFP release.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the CC0-1.0 public-domain dedication explicitly declared on CaltechDATA record 10.22002/6bhj2-vy860).
 - Ethics approvals recorded in dataset_description.json: Institutional Review Boards of Caltech, Casa Colina Hospital, and UCLA (ClinicalTrials.gov identifier: NCT01958086). Quoted from Bougou et al. (2026), Cell, doi:10.1016/j.cell.2026.07.032, STAR Methods (Experimental model and study participant details): "Participants JJ and RD are right-handed males (ages 55 and 40) enrolled in a brain-machine interface (BMI) clinical trial (clinicaltrials.gov identifier: NCT01958086), approved by the institutional review boards of Caltech, Casa Colina Hospital, and UCLA.".
 
 ## At a glance

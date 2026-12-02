@@ -1,8 +1,8 @@
 {
-  "Name": "Encoding of intended and observed actions in human PPC and motor cortex: Utah-array LFP (CaltechDATA 6bhj2-vy860)",
+  "Name": "Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "License": "CC0-1.0",
   "Authors": [
     "Bougou V",
