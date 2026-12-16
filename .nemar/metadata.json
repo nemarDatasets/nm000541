@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex",
-  "description": "Local field potential recordings from chronically implanted Utah microelectrode arrays in motor cortex and posterior parietal cortex (SPL, SMG) of two tetraplegic participants in a brain-machine interface clinical trial. Participants performed instructed (intention) and observed-action tasks across 12 conditions (hand x action x direction). The BIDS conversion contains about 2.8 hours of epoched LFP at 1 kHz, supporting study of hierarchical and context-dependent action encoding.",
-  "methods_description": "LFP was recorded at 1 kHz from 96-channel (participant JJ: motor cortex and PPC) and 64-channel (participant RD: MCM, MCL, SPL, SMG) Utah arrays. Trials lasted 3.5 s, with the first 500 ms as baseline, and were concatenated and written as BrainVision float32 with condition labels as events.",
+  "description": "Local field potential (LFP) recordings at 1 kHz from Utah microelectrode arrays implanted in motor cortex and posterior parietal cortex of two tetraplegic participants in a brain-machine interface clinical trial. Participants performed instructed actions (intention) and observed actions (observation) across 12 conditions defined by hand, action and direction. The data support analysis of hierarchical and context-dependent encoding of actions. This is a BIDS conversion of the released epoched LFP.",
+  "methods_description": "Utah-array LFP was recorded at 1 kHz with Blackrock NeuroPort. JJ had two 96-channel arrays (motor cortex and PPC/SPL), and RD had four 64-channel arrays (MCM, MCL, SPL, SMG). Trials lasted 3.5 s with a 500 ms baseline. They were concatenated across sessions and written as BrainVision float32 with condition labels as events.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,24 +20,19 @@
       "term": "Utah array"
     },
     {
+      "term": "local field potential"
+    },
+    {
       "term": "posterior parietal cortex"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "motor cortex"
     },
     {
       "term": "action observation"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "local field potential"
+      "term": "brain-computer interface"
     },
     {
       "term": "intracortical recording"
@@ -75,6 +70,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -83,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e07fe67e041f5a4afd18d4fc28b23546833602c1e96f2961abd875d1351cf808"
+  "source_hash": "5f779c387cd5d3d41658ffb6dc5462f4c0d88307b836811eb702c8856ecb59bd"
 }
