@@ -37,7 +37,7 @@ From the article (Methods, Participants): Bougou V, Gamez J, Rosario ER, Liu C, 
 
 ## Citation and contact
 
-Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. "Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex". CaltechDATA (https://doi.org/10.22002/6bhj2-vy860, https://data.caltech.edu/records/6bhj2-vy860); Cell (2026), https://doi.org/10.1016/j.cell.2026.07.032. This deposit is a signal-identical BIDS conversion of the Utah-array LFP release.
+Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. "Hierarchical and Context-Dependent Encoding of Actions in Human Posterior Parietal and Motor Cortex". CaltechDATA (https://doi.org/10.22002/6bhj2-vy860, https://data.caltech.edu/records/6bhj2-vy860); Cell (2026), https://doi.org/10.1016/j.cell.2026.07.032. This deposit is a converted from upstream recordings BIDS conversion of the Utah-array LFP release.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -46,4 +46,4 @@ Bougou V, Gamez J, Rosario ER, Liu C, Pejsa K, Bari A, Andersen RA. "Hierarchica
 
 ## At a glance
 
-- 2 participant(s); task(s): intention, observation (conversion is signal-identical; details in Conversion below).
+- 2 participant(s); task(s): intention, observation (conversion is converted from upstream recordings; details in Conversion below).
